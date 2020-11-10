@@ -1,3 +1,7 @@
 # Welcome to the DAYCLI-message wiki!
-The U.S. National Oceanic and Atmospheric Administration (NOAA) National Centers for Environmental Information (NCEI), in cooperation with WMO Inter
--programme Expert Team on Data Representation Maintenance and Monitoring (IPET-DRMM) and NOAA National Centers for Environmental Prediction (NCEP), developed a BUFR template for transmission of daily climate observations in BUFR format : the ### DAYCLI message.
+The U.S. National Oceanic and Atmospheric Administration (NOAA) National Centers for Environmental Information (NCEI), in cooperation with the former WMO Inter-programme Expert Team on Data Representation Maintenance and Monitoring (IPET-DRMM) and NOAA National Centers for Environmental Prediction (NCEP), developed a BUFR template for transmission of daily climate observations in BUFR format : the **DAYCLI message**.
+
+A first BUFR Template, the BUFR template 3 07 074 was used for a 1 year trial phase. The assessment of February 2019 to January 2020 trial phase suggested to reflect the differing observing practices in a new BUFR template by introducing  additional  metadata  information  regarding  variable
+-specific  observing times and/or observing periods, where appropriate.
+
+The Task-Team on Table Driven Code Forms ([ET-TDCF](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-8)) from INFCOM with the National Centers for Environmental Information ([NCEI](https://www.ncei.noaa.gov/)) and the Expert-Team on Data Requirements for Climate Services (ET-DRC) from SERCOM are collaborating to finalise this new DAYCLI message.
