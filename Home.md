@@ -10,8 +10,9 @@ In October 2022, the DAYCLI message will be presented at the 2nd Climate Observa
 :https://github.com/ET-DRC/DAYCLI-message/blob/main/Conference/20220603_Draft_Abstract_2nd_GCOS_Conference%20_V4.pdf 
 
 Access to the [DAYCLI A0 poster](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A0.pdf)
-Access to the DAYCLI A0 poster with cutting marks
-Access to the DAYCLI A1 poster
-Access to the DAYCLI A1 poster with cutting marks
-Access to the CLIMAT poster of the DWD
+
+Access to the [DAYCLI A0 poster with cutting marks](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A0_marks.pdf)
+Access to the [DAYCLI A1 poster](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A1.pdf)
+Access to the [DAYCLI A1 poster with cutting marks](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A1_marks.pdf)
+Access to the [CLIMAT poster of the DWD](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/Poster_ClimateArchive_20221011_DWD.pdf)
 
