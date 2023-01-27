@@ -17,6 +17,6 @@ Access to the [CLIMAT poster of the DWD](https://github.com/ET-DRC/DAYCLI-messag
 
 An handbook is currently under construction...
 
-A list of possible references on DAYCLI is available here: [https://github.com/ET-DRC/DAYCLI-message/blob/main/Graphics/DAYCLImessage.pdf](References)
+A list of possible references on DAYCLI is available here: https://github.com/ET-DRC/DAYCLI-message/blob/main/Graphics/DAYCLImessage.pdf
 
 A Discussions space is accessible to everyone here:  [https://github.com/ET-DRC/DAYCLI-message/discussions](https://github.com/ET-DRC/DAYCLI-message/discussions)
