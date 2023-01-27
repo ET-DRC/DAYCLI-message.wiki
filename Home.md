@@ -6,7 +6,7 @@ Most of the information on the DAYCLI message and the BUFR template could be fin
 
 The [BUFR Template 0 07 075]( https://community.wmo.int/activity-areas/wis/wis-manuals) is the template to allow exchanging worldwide, each month, daily data: Minimum Temperature, Maximum Temperature, Mean Temperature, Precipitation, Snow and Fresh snow.
 
-In October 2022, the DAYCLI message has been presented at the 2nd Climate Observation Conference. The DAYCLI abstract is available
+In October 2022, the DAYCLI message has been presented at the 2nd Climate Observation Conference. The DAYCLI abstract is available here
 :https://github.com/ET-DRC/DAYCLI-message/blob/main/Conference/20220603_Draft_Abstract_2nd_GCOS_Conference%20_V4.pdf 
 
 Access to the [DAYCLI A0 poster](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A0.pdf), 
@@ -17,3 +17,4 @@ Access to the [CLIMAT poster of the DWD](https://github.com/ET-DRC/DAYCLI-messag
 
 An handbook is currently under construction...
 
+A Discussions space is accessible to everyone here:  [https://github.com/ET-DRC/DAYCLI-message/discussions](https://github.com/ET-DRC/DAYCLI-message/discussions)
