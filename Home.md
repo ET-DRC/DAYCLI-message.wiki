@@ -4,7 +4,7 @@ The Task-Team on Table Driven Code Forms ([TT-TDCF](https://community.wmo.int/go
 
 Most of the information on the DAYCLI message and the BUFR template could be find on the GITHUB of the Task Team on TDCF :https://github.com/wmo-im/BUFR4/issues/51
 
-The [BUFR Template 0 07 075]( https://community.wmo.int/activity-areas/wis/wis-manuals) is the template to allow exchanging worldwide, each month, daily data: Minimum Temperature, Maximum Temperature, Mean Temperature, Precipitation, Snow and Fresh snow.
+The [BUFR Template 0 07 075]( https://community.wmo.int/activity-areas/wis/wis-manuals) is the template to allow exchanging worldwide, each month, daily data: Minimum Temperature, Maximum Temperature, Mean Temperature, Precipitation, Snow and Fresh snow. The template FM 94 3 07 075 is described in the Manual on Code, Bart B Binary Codes, WMO-No. 306:[https](https://community.wmo.int/en/activity-areas/wis/volume-i2)[://community.wmo.int/en/activity-areas/wis/volume-i2](https://community.wmo.int/en/activity-areas/wis/volume-i2)
 
 In October 2022, the DAYCLI message has been presented at the 2nd Climate Observation Conference. The DAYCLI abstract is available here
 :https://github.com/ET-DRC/DAYCLI-message/blob/main/Conference/20220603_Draft_Abstract_2nd_GCOS_Conference%20_V4.pdf 
@@ -14,6 +14,13 @@ Access to the [DAYCLI A0 poster with cutting marks](https://github.com/ET-DRC/DA
 Access to the [DAYCLI A1 poster](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A1.pdf), 
 Access to the [DAYCLI A1 poster with cutting marks](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A1_marks.pdf), 
 Access to the [CLIMAT poster of the DWD](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/Poster_ClimateArchive_20221011_DWD.pdf).
+
+Since 2024, the DAYCLI report is specified in the Manual on the WMO Integrated Global Observing System, Annex VIII to the WMO Technical Regulations, 2023 edition, Updated in 2024, [WMO-No. 1160] (‭https://library.wmo.int/records/item/55063-manual-on-the-wmo-integrated-global-observing-system)
+
+
+
+
+
 
 An handbook is currently under construction...
 
