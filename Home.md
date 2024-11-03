@@ -15,7 +15,10 @@ Access to the [DAYCLI A1 poster](https://github.com/ET-DRC/DAYCLI-message/blob/m
 Access to the [DAYCLI A1 poster with cutting marks](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/20221005_DAYCLI_poster_A1_marks.pdf), 
 Access to the [CLIMAT poster of the DWD](https://github.com/ET-DRC/DAYCLI-message/blob/main/poster/Poster_ClimateArchive_20221011_DWD.pdf).
 
-Since 2024, the DAYCLI report is specified in the Manual on the WMO Integrated Global Observing System, Annex VIII to the WMO Technical Regulations, 2023 edition, Updated in 2024, [WMO-No. 1160] (‭https://library.wmo.int/records/item/55063-manual-on-the-wmo-integrated-global-observing-system)
+Since 2024, the DAYCLI report is specified in the Manual on the WMO Integrated Global Observing System, Annex VIII to the WMO Technical Regulations, 2023 edition, Updated in 2024, [WMO-No. 1160] (‭https://library.wmo.int/records/item/55063-manual-on-the-wmo-integrated-global-observing-system):
+
+* **5.1.14 Members should provide daily and monthly summaries (DAYCLI and CLIMAT reports) of observations made at their surface land stations on a monthly basis, according to the Manual on Codes (WMO‑No. 306).**
+
 
 
 
