@@ -1,5 +1,7 @@
 # Welcome to the DAYCLI message wiki!
 
+The latest presentation on DAYCLI (Jay Lawrimore, July 2024) is available here:  https://github.com/ET-DRC/DAYCLI-message/blob/main/Presentations/DAYCLI_JayLawrimore_15jul24.pdf
+
 The Task-Team on Table Driven Code Forms ([TT-TDCF](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-8)) from INFCOM and the Expert-Team on Data Requirements for Climate Services ([ET-DRC](https://community.wmo.int/governance/commission-membership/commission-weather-climate-water-and-related-environmental-service-applications-sercom/commission-services-officers/sercom-management-group/standing-committee-climate-services/expert-team-data-requirement-climate-services)) from SERCOM are collaborating with WMO Members to improve the **DAYCLI message**.
 
 Most of the information on the DAYCLI message and the BUFR template could be find on the GITHUB of the Task Team on TDCF :https://github.com/wmo-im/BUFR4/issues/51
@@ -25,7 +27,7 @@ Since 2024, the DAYCLI report is specified in the Manual on the WMO Integrated G
 
 
 
-An handbook is currently under construction...
+An handbook is currently under construction. A summary of the DAYCLI project and its handbook is available here: https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20241106%20-%20DAYCLI%20handbook.pdf
 
 A list of possible references on DAYCLI is available here: https://github.com/ET-DRC/DAYCLI-message/blob/main/Graphics/DAYCLImessage.pdf
 
