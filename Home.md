@@ -6,7 +6,7 @@ The Task-Team on Table Driven Code Forms ([TT-TDCF](https://community.wmo.int/go
 
 Most of the information on the DAYCLI message and the BUFR template could be find on the GITHUB of the Task Team on TDCF :https://github.com/wmo-im/BUFR4/issues/51
 
-The [BUFR Template 0 07 075]( https://community.wmo.int/activity-areas/wis/wis-manuals) is the template to allow exchanging worldwide, each month, daily data: Minimum Temperature, Maximum Temperature, Mean Temperature, Precipitation, Snow and Fresh snow. The template FM 94 3 07 075 is described in the Manual on Code, Bart B Binary Codes, WMO-No. 306:[https](https://community.wmo.int/en/activity-areas/wis/volume-i2)[://community.wmo.int/en/activity-areas/wis/volume-i2](https://community.wmo.int/en/activity-areas/wis/volume-i2)
+___The [BUFR Template 0 07 075]( https://community.wmo.int/activity-areas/wis/wis-manuals) is the template to allow exchanging worldwide, each month, daily data: Minimum Temperature, Maximum Temperature, Mean Temperature, Precipitation, Snow and Fresh snow. The template FM 94 3 07 075 is described in the Manual on Code, Bart B Binary Codes, WMO-No. 306:[https](https://community.wmo.int/en/activity-areas/wis/volume-i2)[://community.wmo.int/en/activity-areas/wis/volume-i2](https://community.wmo.int/en/activity-areas/wis/volume-i2)___
 
 In October 2022, the DAYCLI message has been presented at the 2nd Climate Observation Conference. The DAYCLI abstract is available here
 :https://github.com/ET-DRC/DAYCLI-message/blob/main/Conference/20220603_Draft_Abstract_2nd_GCOS_Conference%20_V4.pdf 
