@@ -1,7 +1,7 @@
 Welcome to the DAYCLI message wiki!
 
-"Access the demand for publication of the DAYCLI guidelines version of the 2026/10/12.":https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20261012/DAYCLI_Guidelines_SERCOM_Approval.pdf
-"Access the last revised Guidelines version of the 12/10/2026":https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20261012/20261012_DAYCLI_Reference_Version_for_SERCOM_Endorssement.pdf
+"Access the demand for publication of the DAYCLI guidelines version of the 12/10/2026.":https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20261012/DAYCLI_Guidelines_SERCOM_Approval.pdf
+"Access the last revised Guidelines version of the 12/10/2026.":https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20261012/20261012_DAYCLI_Reference_Version_for_SERCOM_Endorssement.pdf
 
 "Access the Guidelines distributed for review the 22/05/2026":https://github.com/ET-DRC/DAYCLI-message/blob/main/handbook/20260522/20260522_DAYCLI_SC-CLI_Draft.pdf
 
